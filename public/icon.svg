@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">
+  <rect width="64" height="64" fill="#141a18"/>
+  <polygon points="32,30 56,42 32,54 8,42" fill="#4f9e48"/>
+  <polygon points="32,30 56,42 32,50 8,42" fill="#63b856"/>
+  <polygon points="8,42 32,54 32,58 8,46" fill="#845c3a"/>
+  <polygon points="56,42 32,54 32,58 56,46" fill="#6b482c"/>
+  <rect x="24" y="34" width="16" height="6" fill="#5c3c24"/>
+  <rect x="28" y="22" width="8" height="12" fill="#f58a24"/>
+  <rect x="30" y="16" width="4" height="8" fill="#ffe066"/>
+  <rect x="30" y="26" width="4" height="6" fill="#e0482a"/>
+</svg>

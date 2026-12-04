@@ -1,0 +1,6 @@
+{
+  "name": "Pixel Frontier",
+  "description": "Isometric pixel-art survival adventure with jump platforming, 2x crisp pixel density, caustic water physics, seasonal flora, organic world generation, and dynamic weather.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
